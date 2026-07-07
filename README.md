@@ -1,5 +1,7 @@
 # Mwaki Experience
 
+🔗 **Live Demo:** [https://mwakidemo.vercel.app/](https://mwakidemo.vercel.app/)
+
 A premium 3D restaurant/lounge website for "Mwaki Experience" located in Bhopal. Built with React, Vite, Three.js, Framer Motion, and Tailwind CSS.
 
 ## Features
